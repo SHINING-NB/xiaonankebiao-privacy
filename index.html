@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小南课表 · 隐私政策</title>
+<style>
+  :root { --primary:#3D6BFF; --text:#1B2430; --text2:#4A5568; --line:#E8ECF4; --bg:#F4F6FB; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+    line-height:1.85; font-size:15px; }
+  .hero { background:linear-gradient(135deg,#5B86FF 0%,#3D6BFF 100%); color:#fff; padding:36px 20px 30px; }
+  .hero .wrap { max-width:760px; margin:0 auto; }
+  .hero .badge { display:inline-block; font-size:12px; letter-spacing:.5px; background:rgba(255,255,255,.18);
+    border:1px solid rgba(255,255,255,.35); border-radius:999px; padding:3px 12px; margin-bottom:12px; }
+  .hero h1 { margin:0; font-size:26px; font-weight:700; }
+  .hero p { margin:8px 0 0; font-size:13px; opacity:.92; }
+  .card { max-width:760px; margin:-18px auto 40px; background:#fff; border-radius:18px;
+    box-shadow:0 6px 26px rgba(27,36,48,.08); padding:26px 24px 30px; }
+  h2 { font-size:16px; margin:26px 0 8px; padding-left:10px; border-left:4px solid var(--primary); line-height:1.4; }
+  h2:first-child { margin-top:4px; }
+  p { margin:8px 0; color:var(--text2); }
+  .lead { background:#F6F8FE; border-radius:12px; padding:12px 14px; color:var(--text2); }
+  ol { margin:6px 0 6px 0; padding-left:22px; color:var(--text2); }
+  li { margin:5px 0; }
+  .muted { font-size:13px; color:#8A94A6; }
+  .contact { background:#F6F8FE; border-radius:12px; padding:12px 14px; margin-top:8px; }
+  .contact b { color:var(--text); }
+  hr { border:none; border-top:1px solid var(--line); margin:26px 0 0; }
+  footer { max-width:760px; margin:0 auto 30px; text-align:center; font-size:12px; color:#8A94A6; padding:0 16px; }
+  @media (max-width:480px){ .card{ margin:-14px 12px 30px; padding:20px 16px 24px; } .hero h1{ font-size:22px; } }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <span class="badge">小南课表 · 隐私政策</span>
+      <h1>小南课表隐私政策</h1>
+      <p>更新日期：2026年12月27日 ｜ 生效日期：2026年12月27日</p>
+    </div>
+  </header>
+
+  <main class="card">
+    <p class="lead">欢迎使用"小南课表"（以下简称"本应用"）。本应用是一款由个人开发者提供的课表辅助工具，用于帮助南宁学院学生查询、整理和查看自己的课程表。我们深知个人信息对你的重要性，并会尽全力保护你的个人信息安全。请你在使用本应用前，仔细阅读并了解本政策。</p>
+
+    <h2>一、我们如何收集和使用你的个人信息</h2>
+    <p><b>1. 登录认证信息</b><br>
+    本应用提供两种登录方式，均由你的设备直接与南宁学院相关系统通信，不经过开发者服务器：<br>
+    （1）<b>微信扫码登录（推荐）</b>：你在本应用内获取二维码后，使用微信扫码并在手机上确认登录南宁学院统一身份认证（https://authserver.unn.edu.cn）。确认后，本应用在你的设备上自动完成一网通办（https://ehall.unn.edu.cn）与教务系统（https://jw.unn.edu.cn）的登录并读取你的课表。扫码确认在微信与学校统一身份认证页面中完成，本应用不读取、不保存你的微信账号、头像、昵称等信息；登录会话（Cookie）仅临时保存在本机内存中，退出登录或关闭本应用即失效，不会写入本地存储。<br>
+    （2）<b>教务系统账号密码登录（备用）</b>：你输入学号与教务系统密码，仅用于在你的设备上直接向教务系统（https://jw.unn.edu.cn）发起登录请求。我们不会将你的学号、密码上传至开发者服务器或任何第三方服务器，也不会在设备上保存密码。</p>
+    <p><b>2. 课表数据</b><br>
+    从教务系统获取到的课程名称、教师、教室、周次、节次等信息，仅保存在你的设备本地，用于在课表中展示。</p>
+    <p><b>3. 我们不会收集的信息</b><br>
+    本应用不会收集你的姓名、身份证号、手机号、位置信息、通讯录、相册、剪贴板、设备标识符等信息，也不包含任何第三方统计、广告或推送 SDK。</p>
+
+    <h2>二、我们申请的权限</h2>
+    <p>本应用仅申请以下权限：</p>
+    <ul>
+      <li>网络访问（INTERNET）：用于访问南宁学院统一身份认证（authserver.unn.edu.cn）、一网通办（ehall.unn.edu.cn）与教务系统（jw.unn.edu.cn），完成登录、读取学期列表和课表。</li>
+    </ul>
+    <p>如你拒绝该权限，将无法使用"导入课表"功能，但不影响你查看已保存在本机的课表。</p>
+
+    <h2>三、信息的存储</h2>
+    <ol>
+      <li>存储位置：所有数据（课表、开学日期、显示设置、已记住的学号）仅保存在你的设备本地。</li>
+      <li>存储期限：在你主动删除或卸载本应用前，数据将一直保留。</li>
+      <li>删除方式：你可以在"我的 → 清空课表数据"中一键清除全部课表数据；卸载本应用将删除全部本地数据。</li>
+    </ol>
+
+    <h2>四、信息的共享、转让、公开披露</h2>
+    <p>本应用不会向任何公司、组织或个人共享、转让、公开披露你的个人信息。</p>
+
+    <h2>五、你的权利</h2>
+    <ol>
+      <li>你可以随时在"我的"页面修改开学日期、显示设置。</li>
+      <li>你可以随时在"我的"页面清空课表数据。</li>
+      <li>你可以通过卸载本应用删除全部本地数据。</li>
+    </ol>
+
+    <h2>六、未成年人保护</h2>
+    <p>若你是未满14周岁的未成年人，请在监护人的陪同下阅读本政策并使用本应用。</p>
+
+    <h2>七、与南宁学院的关系</h2>
+    <p>本应用为第三方个人开发的非官方应用，与南宁学院及教务系统运营方不存在隶属、合作或授权关系。"南宁学院"字样仅用于客观说明本应用可对接的教务系统。</p>
+
+    <h2>八、本政策的更新</h2>
+    <p>我们可能会适时修订本政策，更新后的政策将在本应用内公布。</p>
+
+    <h2>九、联系我们</h2>
+    <div class="contact">
+      <p style="margin:0">如果你对本政策有任何疑问、意见或建议，可通过以下方式联系我们：</p>
+      <p style="margin:4px 0 0"><b>电子邮箱：</b>sm3421890160@qq.com</p>
+    </div>
+    <hr>
+    <p class="muted">本页面为"小南课表"的隐私政策网页版，内容与应用内展示一致。</p>
+  </main>
+
+  <footer>小南课表 · 第三方学习辅助工具，非南宁学院官方应用</footer>
+</body>
+</html>
